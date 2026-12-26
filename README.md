@@ -1,8 +1,8 @@
-# 🚀 Lyric Formatter
+# Lyric Formatter
 
 Lyric Formatter is a lightweight, fully client-side web tool built with Vanilla JS and Tailwind CSS. It automatically formats song lyrics, handling capitalization based on the Indonesian Spelling System (EYD), removing unnecessary punctuation, and converting the text into ready-to-use HTML.
 
-## ✨ Key Features
+## Features
 
 * **Title Formatting:** Automatically converts raw song titles into Capital Each Word format.
 * **Smart Capitalization (EYD):** Corrects capitalization at the beginning of each line and for specific words (like Tuhan, Allah, etc.) using checkbox configurations or custom vocabulary input.
@@ -11,14 +11,12 @@ Lyric Formatter is a lightweight, fully client-side web tool built with Vanilla 
 * **One-Click Copy:** Quick copy buttons for both the title and the final HTML code, complete with visual success indicators.
 * **Responsive UI:** A modern, fully responsive interface built with Tailwind CSS.
 
-## 💻 Application Preview
+## Preview
 
 ![Home Page](./previews/home-page.png)
 *Home page.*
 
-## 🛠️ Tech Stack
-
-The main technologies used in this project include:
+## Tech Stack
 
 * **Frontend:**
     * HTML5
@@ -27,7 +25,7 @@ The main technologies used in this project include:
 
 *This is a client-side only application and does not require a backend or database.*
 
-## ⚙️ Installation & Setup
+## Getting Started
 
 Follow these steps to get the project running on your local machine:
 
@@ -50,11 +48,13 @@ Follow these steps to get the project running on your local machine:
 
 3.  The application should now be running in your browser.
 
-## 🔗 Links
+## Links
 
-* **Live Demo:** [fandipres.github.io/lyric-formatter](https://fandipres.github.io/lyric-formatter)
+* **Website:** [fandipres.github.io/lyric-formatter](https://fandipres.github.io/lyric-formatter)
 * **Repository:** [github.com/fandipres/lyric-formatter](https://github.com/fandipres/lyric-formatter)
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+
+Part of [Presly Studio](https://www.fandipres.my.id).
